@@ -3,12 +3,16 @@ type ArticleDates = {published: string; modified: string};
 // Dates reflect editorial changes in the site's Asia/Dubai time zone.
 const originalGuide = {published:'2026-11-05',modified:'2026-11-12'};
 const dates: Record<string, ArticleDates> = {
- 'tv-buffering-fast-internet': {published:'2026-11-20',modified:'2026-11-20'},
- 'dns-server-not-responding': {published:'2026-11-19',modified:'2026-11-19'},
- 'one-website-wont-load': {published:'2026-11-17',modified:'2026-11-19'},
- 'wifi-connected-no-internet': {published:'2026-11-15',modified:'2026-11-17'},
- 'internet-slow-at-night': {published:'2026-11-14',modified:'2026-11-14'},
- 'internet-keeps-disconnecting': {published:'2026-11-14',modified:'2026-11-14'},
+ 'tv-buffering-fast-internet': {published:'2026-11-20',modified:'2026-12-12'},
+ 'dns-server-not-responding': {published:'2026-11-19',modified:'2026-12-12'},
+ 'one-website-wont-load': {published:'2026-11-17',modified:'2026-12-12'},
+ 'wifi-connected-no-internet': {published:'2026-11-15',modified:'2026-12-12'},
+ 'internet-slow-at-night': {published:'2026-11-14',modified:'2026-12-12'},
+ 'internet-keeps-disconnecting': {published:'2026-11-14',modified:'2026-12-12'},
+ 'bufferbloat-explained-and-how-to-fix-it': {published:'2026-12-12',modified:'2026-12-12'},
+ 'gaming-ping-and-packet-loss-guide': {published:'2026-12-12',modified:'2026-12-12'},
+ 'fiber-vs-cable-vs-5g-home-internet': {published:'2026-12-12',modified:'2026-12-12'},
+ 'mesh-wifi-vs-wifi-extender-guide': {published:'2026-12-12',modified:'2026-12-12'},
  'what-is-a-good-internet-speed': {...originalGuide},
  'how-to-test-internet-speed': {...originalGuide,modified:'2026-11-17'},
  'why-is-my-wifi-so-slow': {...originalGuide,modified:'2026-11-22'},

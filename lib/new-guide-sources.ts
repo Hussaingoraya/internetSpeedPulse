@@ -19,4 +19,8 @@ export const newGuideSources: Record<string, {label:string; url:string}[]> = {
  'ethernet-vs-wifi': [broadband,{label:'TP-Link guide to checking Ethernet link speed',url:'https://www.tp-link.com/us/support/faq/2899/'}],
  'speed-test-evidence-for-provider': [broadband],
  'mbps-vs-mbs': [{label:'NIST guide to decimal and binary prefixes',url:'https://www.nist.gov/pml/special-publication-811/nist-guide-si-chapter-4-two-classes-si-units-and-si-prefixes'}],
+ 'bufferbloat-explained-and-how-to-fix-it': [{label:'IETF RFC 8290: The Flow Queue CoDel Packet Scheduler and Active Queue Management Algorithm',url:'https://www.rfc-editor.org/rfc/rfc8290'},{label:'IETF RFC 7567: Recommendations Regarding Active Queue Management',url:'https://www.rfc-editor.org/rfc/rfc7567'},{label:'OpenWrt Smart Queue Management (SQM) overview',url:'https://openwrt.org/docs/guide-user/network/traffic-shaping/sqm'}],
+ 'gaming-ping-and-packet-loss-guide': [{label:'IETF RFC 3393: IP Packet Delay Variation Metric for IPPM',url:'https://www.rfc-editor.org/rfc/rfc3393'},{label:'Cloudflare: What is packet loss and latency?',url:'https://www.cloudflare.com/learning/network-layer/what-is-packet-loss/'},appleWiFi],
+ 'fiber-vs-cable-vs-5g-home-internet': [{label:'FCC Broadband Consumer Labels overview',url:'https://www.fcc.gov/broadbandlabels'},broadband,{label:'Verizon: symmetric fiber vs. asymmetric cable overview',url:'https://www.verizon.com/home/internet/fios-fastest-internet/verizon-fios-vs-cable-tv/'}],
+ 'mesh-wifi-vs-wifi-extender-guide': [appleWiFi,{label:'Apple: Reducing wireless interference',url:'https://support.apple.com/en-us/102319'},broadband],
 };

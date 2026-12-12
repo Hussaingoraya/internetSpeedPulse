@@ -221,15 +221,19 @@ export const pages: Record<string,{title:string;description:string;sections:[str
     "sections": [
       [
         "Estimates with limits",
-        "Device load, Wi-Fi, VPNs, traffic, routing and server capacity affect readings. Compare repeated measurements under the same conditions. A result alone does not identify a faulty provider, router or cable."
+        "Browser throughput tests estimate the live path between your specific browser tab and the chosen measurement endpoint at one point in time. Device CPU load, Wi-Fi signal attenuation, VPN encryption, background household transfers, ISP peering routes, and remote server load all affect readings. Compare at least three repeated measurements under consistent conditions, and remember that a single low speed reading by itself does not prove a faulty ISP line, router, or cable."
+      ],
+      [
+        "Not a line-rate certification or diagnostic guarantee",
+        "InternetSpeed Pulse is a bounded browser-based measurement tool capped at 512 MB per direction to protect metered connections. It does not measure physical DSL/DOCSIS/PON line synchronization rates, raw ICMP packet loss, or application-specific game server routes. For formal contract disputes, always check what testing procedure your internet service provider officially accepts."
       ],
       [
         "Examples and independence",
-        "Worked examples are explicitly hypothetical or calculated. We do not claim original laboratory tests, provider rankings, independent accuracy certification or identical results to Ookla. InternetSpeed Pulse is an independent project operated by Hussain Aslam."
+        "Worked household speed budgets, transfer durations, and diagnostic walkthroughs across our guides are explicitly labeled as illustrative or calculated scenarios rather than original laboratory tests. We do not claim provider rankings, independent accuracy certification, or equivalence to Ookla Speedtest. InternetSpeed Pulse is an independent publication operated by Hussain Aslam."
       ],
       [
         "Independent measurements and advertising",
-        "Speed test measurements and troubleshooting guides are maintained independently of any internet service provider, router manufacturer, or advertising partner. Advertising does not influence test results or editorial recommendations."
+        "Speed test code, measurement endpoints, and troubleshooting guides are maintained independently of any internet service provider, router manufacturer, or advertising network. Advertising displayed on indexable pages never influences measurement results, benchmark tables, or editorial conclusions."
       ]
     ]
   },

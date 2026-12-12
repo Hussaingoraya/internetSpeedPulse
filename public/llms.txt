@@ -1,0 +1,49 @@
+# InternetSpeed Pulse — Independent Browser Speed Test & Network Diagnostics
+
+> Free, no-sign-up browser speed test measuring sustained download throughput, upload throughput, idle HTTP latency, jitter, and download/upload loaded latency (bufferbloat) — paired with 25 practical networking & Wi-Fi troubleshooting guides.
+
+- Homepage & Speed Test: https://internetspeedpulse.online/
+- Connection Guides Hub (25 guides): https://internetspeedpulse.online/blog/
+- Measurement Methodology: https://internetspeedpulse.online/methodology/
+- Bandwidth & Download Time Calculators: https://internetspeedpulse.online/tools/
+- Measurement Endpoints: https://internetspeedpulse.online/servers/
+- XML Sitemap: https://internetspeedpulse.online/sitemap.xml
+
+## Specialized Diagnostic Tests
+- Wi-Fi Speed Test: https://internetspeedpulse.online/wifi-speed-test/
+- Ping, Jitter & Loaded Latency Test: https://internetspeedpulse.online/ping-test/
+- Upload Speed Test: https://internetspeedpulse.online/upload-speed-test/
+- 4K HDR Streaming Speed Test: https://internetspeedpulse.online/4k-streaming-speed-test/
+
+## Flagship Networking & Troubleshooting Guides
+- Bufferbloat Explained & How SQM Fixes Loaded Latency: https://internetspeedpulse.online/blog/bufferbloat-explained-and-how-to-fix-it/
+- Online Gaming Ping, Jitter & Packet Loss Guide: https://internetspeedpulse.online/blog/gaming-ping-and-packet-loss-guide/
+- Fiber vs. Cable vs. 5G Home Internet Comparison: https://internetspeedpulse.online/blog/fiber-vs-cable-vs-5g-home-internet/
+- Mesh Wi-Fi vs. Wi-Fi Extender vs. Wired Access Point: https://internetspeedpulse.online/blog/mesh-wifi-vs-wifi-extender-guide/
+- What Is a Good Internet Speed? Household Mbps Guide: https://internetspeedpulse.online/blog/what-is-a-good-internet-speed/
+- How Much Internet Speed Do I Need?: https://internetspeedpulse.online/blog/how-much-internet-speed-do-i-need/
+- How to Test Internet Speed Accurately: https://internetspeedpulse.online/blog/how-to-test-internet-speed/
+- Download vs. Upload Speed Explained: https://internetspeedpulse.online/blog/download-vs-upload-speed/
+- Ping and Jitter Explained: https://internetspeedpulse.online/blog/ping-and-jitter-explained/
+- Why Is My Wi-Fi So Slow?: https://internetspeedpulse.online/blog/why-is-my-wifi-so-slow/
+- 2.4 GHz vs. 5 GHz vs. 6 GHz Wi-Fi Bands: https://internetspeedpulse.online/blog/wifi-bands-24-5-6-ghz/
+- Ethernet vs. Wi-Fi Speed Comparison: https://internetspeedpulse.online/blog/ethernet-vs-wifi/
+- Router Placement Guide: https://internetspeedpulse.online/blog/router-placement-guide/
+- Video Call Internet Speed Guide: https://internetspeedpulse.online/blog/video-call-internet-speed/
+- Mbps vs. MB/s Explained: https://internetspeedpulse.online/blog/mbps-vs-mbs/
+- Does a VPN Slow Down Internet?: https://internetspeedpulse.online/blog/does-vpn-slow-internet/
+- Why Speed Tests Differ: https://internetspeedpulse.online/blog/why-speed-tests-differ/
+- Mobile Data Speed Test Guide: https://internetspeedpulse.online/blog/speed-test-mobile-data/
+- Preparing Speed Test Evidence for Your ISP: https://internetspeedpulse.online/blog/speed-test-evidence-for-provider/
+- TV Buffering Despite Fast Internet: https://internetspeedpulse.online/blog/tv-buffering-fast-internet/
+- DNS Server Not Responding: https://internetspeedpulse.online/blog/dns-server-not-responding/
+- Why One Website Won't Load: https://internetspeedpulse.online/blog/one-website-wont-load/
+- Wi-Fi Connected But No Internet: https://internetspeedpulse.online/blog/wifi-connected-no-internet/
+- Why Is My Internet Slow at Night?: https://internetspeedpulse.online/blog/internet-slow-at-night/
+- Internet Keeps Disconnecting: https://internetspeedpulse.online/blog/internet-keeps-disconnecting/
+
+## Accountability & Policies
+- About & Operator: https://internetspeedpulse.online/about/
+- Editorial Policy: https://internetspeedpulse.online/editorial-policy/
+- Privacy Policy: https://internetspeedpulse.online/privacy/
+- Contact & Corrections: https://internetspeedpulse.online/contact/
