@@ -2,13 +2,13 @@ import {shareImage} from '@/components/LocalizedLayout';
 import type {Metadata} from 'next';
 import Link from 'next/link';
 import {notFound} from 'next/navigation';
-import Art from '@/components/Art';
 import GuideReview from '@/components/GuideReview';
 import AdPlacement from '@/components/AdPlacement';
 import {guideAuthor} from '@/lib/author';
 import {articles,origin} from '@/lib/content';
 import {displayContentDate,getArticleDates} from '@/lib/content-dates';
 import {guideExamples} from '@/lib/guide-examples';
+import {getGuideVisual} from '@/lib/guide-visuals';
 import {newGuideSources} from '@/lib/new-guide-sources';
 import {readingMinutes} from '@/lib/reading-time';
 import {articleSearchTitles} from '@/lib/seo';
@@ -53,9 +53,11 @@ export default async function Article({params}:Props) {
  const relatedSlugs='related' in guide?guide.related:relatedOriginal[slug];
  const related=relatedSlugs.flatMap(relatedSlug=>articles.filter(article=>article.slug===relatedSlug));
  const url=`${origin}/blog/${slug}/`;
+ const visual=getGuideVisual(slug);
  const articleSchema={
   '@context':'https://schema.org','@type':'Article',headline:guide.title,description:guide.description,
   mainEntityOfPage:url,
+  image:{'@type':'ImageObject',url:origin+visual.src,width:visual.width,height:visual.height},
   author:{'@type':guideAuthor.type,name:guideAuthor.name,url:origin+guideAuthor.profilePath},
   publisher:{'@type':'Organization',name:'InternetSpeed Pulse'},
   datePublished:published,dateModified:modified,
@@ -78,7 +80,10 @@ export default async function Article({params}:Props) {
    <div className="byline"><Link href={guideAuthor.profilePath}>{guideAuthor.name}</Link> · {guideAuthor.role} · Published <time dateTime={published}>{displayContentDate(published)}</time> · Updated <time dateTime={modified}>{displayContentDate(modified)}</time></div>
    <p className="byline">Reviewed against primary networking documentation. <Link href="/editorial-policy/">Editorial policy and corrections</Link></p>
   </header>
-  <Art type={guide.art}/>
+  <figure className="editorial-figure">
+   <img src={visual.src} alt={visual.alt} width={visual.width} height={visual.height} loading="eager" decoding="async"/>
+   <figcaption>{visual.caption}</figcaption>
+  </figure>
   <div className="article-body">
    <aside><span className="eyebrow">IN THIS GUIDE</span>
     {guide.sections.map(([title],i)=><a href={`#section-${i}`} key={title}>{title}</a>)}

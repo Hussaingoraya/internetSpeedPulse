@@ -2,6 +2,7 @@ import {shareImage} from '@/components/LocalizedLayout';
 import Link from 'next/link';
 import type {Metadata} from 'next';
 import {origin} from '@/lib/content';
+import {specializedVisuals} from '@/lib/guide-visuals';
 import {FaqList,TestSchema} from './LocalizedHome';
 import SpeedTest from './SpeedTest';
 
@@ -184,11 +185,16 @@ export function SpecializedLinks() {
 
 export function SpecializedTest({slug}:{slug:SpecializedSlug}) {
  const {title,description,heading,steps,tableTitle,tableHeaders,tableRows,tableNote,diagnosticsTitle,diagnostics,guide,secondaryGuide,faq}=specializedTests[slug];
+ const visual=specializedVisuals[slug];
  return <div className="home-shell">
   <TestSchema path={`/${slug}/`} locale="en" title={title} description={description} faq={faq}/>
   <nav className="breadcrumbs" aria-label="Breadcrumb"><Link href="/">Speed test</Link><span>/</span><span>{title}</span></nav>
   <section className="intro"><h1>{title}</h1><p>{description}</p></section>
   <SpeedTest/>
+  <figure className="editorial-figure landing-figure">
+   <img src={visual.src} alt={visual.alt} width={visual.width} height={visual.height} loading="lazy" decoding="async"/>
+   <figcaption>{visual.caption}</figcaption>
+  </figure>
   <section className="prose landing-copy">
    <h2>{heading}</h2>
    <ol>{steps.map(step=><li key={step}>{step}</li>)}</ol>
